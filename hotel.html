@@ -1,105 +1,154 @@
-<!DOCTYPE html>
-<html lang="ru">
+<!doctype html>
+<html lang="ru" class="h-100">
     <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-        <title>Морской Бриз - Сервис бронирования отелей "Перевал"</title>
-        <link rel="stylesheet" href="style.css" />
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Морской Бриз - Перевал</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+        <link rel="stylesheet" href="/style.css" />
     </head>
-    <body>
-        <div class="header-container">
-            <div class="header">
-                <div class="logo-title">
-                    <img src="images/логотип.png" alt="Логотип Перевал" />
-                    <div class="logo">ПЕРЕВАЛ</div>
-                </div>
-                <ul class="menu">
-                    <li><a href="index.html">Главная</a></li>
-                    <li class="dropdown">
-                        <span>Меню ▾</span>
-                        <ul class="features-menu">
-                            <li><a href="catalog.html">Каталог</a></li>
-                            <li><a href="contacts.html">Контакты</a></li>
-                            <li><a href="about.html">О нас</a></li>
+    <body class="h-100 d-flex flex-column">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #d4aaaa">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/логотип.png" alt="Логотип" width="40" class="me-2" />
+                        <span class="fw-bold fs-3" style="color: #272a2a">ПЕРЕВАЛ</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                            <li class="nav-item dropdown">
+                                <a
+                                    class="nav-link dropdown-toggle active"
+                                    href="#"
+                                    role="button"
+                                    data-bs-toggle="dropdown"
+                                    >Меню</a
+                                >
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="catalog.html">Каталог</a></li>
+                                    <li><a class="dropdown-item" href="contacts.html">Контакты</a></li>
+                                    <li><a class="dropdown-item" href="about.html">О нас</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
                         </ul>
-                    </li>
-                    <li><a href="contacts.html">Контакты</a></li>
-                    <li><a href="about.html">О нас</a></li>
-                </ul>
-            </div>
-        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
 
-        <div class="page">
-            <div class="content">
-                <h1>"МОРСКОЙ БРИЗ"</h1>
-                <h3>город Сочи</h3>
-                <h4>✨✨✨</h4>
-                
-                <p>Этот современный отель расположен в 5 минутах ходьбы от пляжа. К услугам гостей круглосуточная стойка регистрации и бесплатный Wi-Fi на всей территории.</p>
-                
-                <h3>Удобства:</h3>
-                <ul>
-                    <li>Бесплатный WI-FI на всей территории</li>
-                    <li>СПА зона с бассейном</li>
-                    <li>Ресторан</li>
-                    <li>Круглосуточная парковка</li>
-                </ul>
-                
-                <h3>Адрес:</h3>
-                <p>г. Сочи, ул. Приморская, стр. 1</p>
-                
-                <h3>Стоимость номера:</h3>
-                <ul>
-                    <li>Одноместный - от 5000 руб/сутки</li>
-                    <li>Двуместный - от 8000 руб/сутки</li>
-                </ul>
-                
-                <img src="images/морской бриз номер.jpg" alt="Номер Морской Бриз" />
-                <img src="images/морской бриз номер 2.jpg" alt="Номер Морской Бриз 2" />
-                <img src="images/панорама морской бриз.jpg" alt="Панорама Морской Бриз" />
-                
-                <div class="feature-block">
-                    <p>Успейте забронировать!</p>
-                    <p>Осталось мало номеров!</p>
-                </div>
-                
-                <p><a href="catalog.html">← Назад к каталогу</a></p>
-            </div>
-        </div>
+        <main class="flex-grow-1">
+            <div class="container py-4">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="card" style="background-color: #d4aaaa">
+                            <div class="card-body">
+                                <h1 class="display-5 fw-bold" style="color: #5d3a3a">МОРСКОЙ БРИЗ</h1>
+                                <h3 class="h4">город Сочи</h3>
+                                <p class="lead">⭐⭐⭐⭐ 4.5 из 5</p>
+                                <p>
+                                    Отель расположен в 5 минутах ходьбы от пляжа. К услугам гостей круглосуточная стойка
+                                    регистрации и бесплатный Wi-Fi.
+                                </p>
 
-        <div class="footer-container">
-            <div class="footer">
-                <div class="footer-column">
-                    <h3>Контакты</h3>
-                    <ul>
-                        <li>📞 +7 (495) 123-45-67</li>
-                        <li>✉️ pereval@booking.ru</li>
-                        <li>📍 г. Ульяновск, ул. Ленина, 1</li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Время работы</h3>
-                    <ul>
-                        <li>Пн-Пт: 10:00 - 18:00</li>
-                        <li>Сб: 11:00 - 17:00</li>
-                        <li>Вс: выходной</li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Мы в соцсетях</h3>
-                    <div class="social-links">
-                        <a href="https://vk.com/ulstu73?from=groups"><img src="images/vk.svg" alt="VK" /></a>
-                        <a href="https://t.me/s/ulstu73"><img src="images/tg.svg" alt="Telegram" /></a>
-                        <a href="https://ok.ru/group/60964706254989"><img src="images/ok.svg" alt="OK" /></a>
+                                <h4>Удобства:</h4>
+                                <ul>
+                                    <li>Бесплатный Wi-Fi</li>
+                                    <li>СПА зона с бассейном</li>
+                                    <li>Ресторан</li>
+                                    <li>Парковка</li>
+                                </ul>
+
+                                <h4>Стоимость:</h4>
+                                <ul>
+                                    <li>Одноместный - от 5000 руб/сутки</li>
+                                    <li>Двуместный - от 8000 руб/сутки</li>
+                                </ul>
+
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <img
+                                            src="images/морской бриз номер.jpg"
+                                            class="img-fluid rounded mb-2"
+                                            alt="Номер"
+                                        />
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img
+                                            src="images/морской бриз номер 2.jpg"
+                                            class="img-fluid rounded mb-2"
+                                            alt="Номер"
+                                        />
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img
+                                            src="images/панорама морской бриз.jpg"
+                                            class="img-fluid rounded mb-2"
+                                            alt="Панорама"
+                                        />
+                                    </div>
+                                </div>
+
+                                <div class="alert alert-warning text-center mt-3">
+                                    <strong>Успейте забронировать! Осталось мало номеров!</strong>
+                                </div>
+
+                                <div class="text-center">
+                                    <a href="catalog.html" class="btn btn-primary">← Назад к каталогу</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-            
-            <div class="copyright">
-                <p>Сервис бронирования отелей "Перевал", все права защищены</p>
+        </main>
+
+        <footer class="mt-auto" style="background-color: #d4aaaa">
+            <div class="container py-4">
+                <div class="row">
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <h5>Контакты</h5>
+                        <ul class="list-unstyled">
+                            <li>+7 (495) 123-45-67</li>
+                            <li>pereval@booking.ru</li>
+                            <li>г. Ульяновск, ул. Ленина, 1</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <h5>Время работы</h5>
+                        <ul class="list-unstyled">
+                            <li>Пн-Пт: 10:00 - 18:00</li>
+                            <li>Сб: 11:00 - 17:00</li>
+                            <li>Вс: выходной</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Мы в соцсетях</h5>
+                        <div class="d-flex gap-3">
+                            <a href="https://vk.com/ulstu73?from=groups"
+                                ><img src="images/vk.svg" alt="VK" width="32"
+                            /></a>
+                            <a href="https://t.me/s/ulstu73"><img src="images/tg.svg" alt="Telegram" width="32" /></a>
+                            <a href="https://ok.ru/group/60964706254989"
+                                ><img src="images/ok.svg" alt="OK" width="32"
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-3 pt-3 border-top border-secondary">
+                    <p class="mb-0 small">Сервис бронирования отелей "Перевал", все права защищены © 2026</p>
+                </div>
             </div>
-        </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     </body>
 </html>

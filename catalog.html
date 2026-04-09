@@ -1,97 +1,349 @@
-<!DOCTYPE html>
-<html lang="ru">
+<!doctype html>
+<html lang="ru" class="h-100">
     <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Каталог - Сервис бронирования отелей "Перевал"</title>
-        <link rel="stylesheet" href="style.css" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+        <link rel="stylesheet" href="/style.css" />
     </head>
-    <body>
-        <div class="header-container">
-            <div class="header">
-                <div class="logo-title">
-                    <img src="images/логотип.png" alt="Логотип Перевал" />
-                    <div class="logo">ПЕРЕВАЛ</div>
-                </div>
-                <ul class="menu">
-                    <li><a href="index.html">Главная</a></li>
-                    <li class="dropdown">
-                        <span>Меню ▾</span>
-                        <ul class="features-menu">
-                            <li><a href="catalog.html">Каталог</a></li>
-                            <li><a href="contacts.html">Контакты</a></li>
-                            <li><a href="about.html">О нас</a></li>
+    <body class="h-100 d-flex flex-column">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #d4aaaa">
+                <div class="container">
+                    <a class="navbar-brand d-flex align-items-center" href="index.html">
+                        <img src="images/логотип.png" alt="Логотип Перевал" width="40" class="me-2" />
+                        <span class="fw-bold fs-3" style="color: #272a2a">ПЕРЕВАЛ</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                            <li class="nav-item dropdown">
+                                <a
+                                    class="nav-link dropdown-toggle active"
+                                    href="#"
+                                    role="button"
+                                    data-bs-toggle="dropdown"
+                                    >Меню</a
+                                >
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="catalog.html">Каталог</a></li>
+                                    <li><a class="dropdown-item" href="contacts.html">Контакты</a></li>
+                                    <li><a class="dropdown-item" href="about.html">О нас</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link active" href="catalog.html">Каталог</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
                         </ul>
-                    </li>
-                    <li><a href="contacts.html">Контакты</a></li>
-                    <li><a href="about.html">О нас</a></li>
-                </ul>
-            </div>
-        </div>
-
-<div class="page">
-    <div class="content">
-        <h1>КАТАЛОГ</h1>
-        
-        <div class="hotel-item">
-            <h3><a href="hotel.html">"Морской Бриз" г. Сочи</a></h3>
-            <p class="price">от 5000 руб/сутки</p>
-            <p>✨✨✨✨</p>
-            <p>5 минут до моря! Окунитесь в настоящий отдых! Номера оборудованы...</p>
-            <img src="images/морской бриз.webp" alt="Морской Бриз" />
-        </div>
-        
-        <div class="hotel-item">
-            <h3>"Космос" г. Москва</h3>
-            <p class="price">от 3500 руб/сутки</p>
-            <p>✨✨✨</p>
-            <p>Вид на ВДНХ! Скидки на семейные номера. Дети до 3-х лет бесплатно...</p>
-            <img src="images/космос.jpg" alt="Космос" />
-        </div>
-        
-        <div class="hotel-item">
-            <h3>"Kamala Dream", Тайланд (Паттайа)</h3>
-            <p class="price">от 9000 руб/сутки</p>
-            <p>✨✨✨✨✨</p>
-            <p>Один из лучших отелей Тайланда! Лучшее обслуживание и питание...</p>
-            <img src="images/Тайланд.jpg" alt="Тайланд" />
-        </div>
-    </div>
-</div>
-
-        <div class="footer-container">
-            <div class="footer">
-                <div class="footer-column">
-                    <h3>Контакты</h3>
-                    <ul>
-                        <li>📞 +7 (495) 123-45-67</li>
-                        <li>✉️ pereval@booking.ru</li>
-                        <li>📍 г. Ульяновск, ул. Ленина, 1</li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Время работы</h3>
-                    <ul>
-                        <li>Пн-Пт: 10:00 - 18:00</li>
-                        <li>Сб: 11:00 - 17:00</li>
-                        <li>Вс: выходной</li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Мы в соцсетях</h3>
-                    <div class="social-links">
-                        <a href="https://vk.com/ulstu73?from=groups"><img src="images/vk.svg" alt="VK" /></a>
-                        <a href="https://t.me/s/ulstu73"><img src="images/tg.svg" alt="Telegram" /></a>
-                        <a href="https://ok.ru/group/60964706254989"><img src="images/ok.svg" alt="OK" /></a>
                     </div>
                 </div>
+            </nav>
+        </header>
+
+        <main class="flex-grow-1">
+            <div class="container py-4">
+                <div class="row mb-4">
+                    <div class="col-12 text-center">
+                        <h1 class="display-4 fw-bold" style="color: #5d3a3a">КАТАЛОГ ОТЕЛЕЙ</h1>
+                        <p class="lead">Выберите идеальное место для вашего отдыха</p>
+                    </div>
+                </div>
+
+                <div class="row mb-5">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="card shadow-sm" style="background-color: #d4aaaa">
+                            <div class="card-header bg-primary text-white">
+                                <h3 class="h5 mb-0">Добавить новый отель</h3>
+                            </div>
+                            <div class="card-body">
+                                <form id="addHotelForm">
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label class="form-label fw-bold">Название отеля *</label>
+                                            <input
+                                                type="text"
+                                                class="form-control"
+                                                id="hotelName"
+                                                placeholder="Введите название отеля"
+                                                required
+                                            />
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label class="form-label fw-bold">Город *</label>
+                                            <input
+                                                type="text"
+                                                class="form-control"
+                                                id="hotelCity"
+                                                placeholder="Введите город"
+                                                required
+                                            />
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label class="form-label fw-bold">Цена (руб/сутки) *</label>
+                                            <input
+                                                type="number"
+                                                class="form-control"
+                                                id="hotelPrice"
+                                                placeholder="Введите цену"
+                                                min="0"
+                                                required
+                                            />
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label class="form-label fw-bold">Рейтинг *</label>
+                                            <select class="form-select" id="hotelRating" required>
+                                                <option value="">Выберите рейтинг</option>
+                                                <option value="1">1 звезда</option>
+                                                <option value="2">2 звезды</option>
+                                                <option value="3">3 звезды</option>
+                                                <option value="4">4 звезды</option>
+                                                <option value="5">5 звезд</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label fw-bold">Описание *</label>
+                                        <textarea
+                                            class="form-control"
+                                            id="hotelDesc"
+                                            rows="2"
+                                            placeholder="Краткое описание отеля..."
+                                            required
+                                        ></textarea>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label fw-bold">URL изображения</label>
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="hotelImage"
+                                            placeholder="images/отель.jpg"
+                                        />
+                                    </div>
+                                    <button type="submit" class="btn btn-success w-100">Добавить отель</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="hotelsContainer"></div>
             </div>
-            
-            <div class="copyright">
-                <p>Сервис бронирования отелей "Перевал", все права защищены</p>
+        </main>
+
+        <footer class="mt-auto" style="background-color: #d4aaaa">
+            <div class="container py-4">
+                <div class="row">
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <h5>Контакты</h5>
+                        <ul class="list-unstyled">
+                            <li>+7 (495) 123-45-67</li>
+                            <li>pereval@booking.ru</li>
+                            <li>г. Ульяновск, ул. Ленина, 1</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <h5>Время работы</h5>
+                        <ul class="list-unstyled">
+                            <li>Пн-Пт: 10:00 - 18:00</li>
+                            <li>Сб: 11:00 - 17:00</li>
+                            <li>Вс: выходной</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Мы в соцсетях</h5>
+                        <div class="d-flex gap-3">
+                            <a href="https://vk.com/ulstu73?from=groups"
+                                ><img src="images/vk.svg" alt="VK" width="32"
+                            /></a>
+                            <a href="https://t.me/s/ulstu73"><img src="images/tg.svg" alt="Telegram" width="32" /></a>
+                            <a href="https://ok.ru/group/60964706254989"
+                                ><img src="images/ok.svg" alt="OK" width="32"
+                            /></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-3 pt-3 border-top border-secondary">
+                    <p class="mb-0 small">Сервис бронирования отелей "Перевал", все права защищены © 2026</p>
+                </div>
             </div>
-        </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            const container = document.querySelector("#hotelsContainer");
+
+            const hotels = (function loadHotelsFromStorage() {
+                const stored = localStorage.getItem("hotels");
+                if (stored) {
+                    return JSON.parse(stored);
+                }
+                return [
+                    {
+                        id: 1,
+                        name: "Морской Бриз",
+                        city: "Сочи",
+                        price: 5000,
+                        rating: 4,
+                        description: "5 минут до моря! Отличный отель!",
+                        image: "images/морской бриз.webp",
+                    },
+                    {
+                        id: 2,
+                        name: "Космос",
+                        city: "Москва",
+                        price: 3500,
+                        rating: 3,
+                        description: "Вид на ВДНХ! Скидки на семейные номера.",
+                        image: "images/космос.jpg",
+                    },
+                    {
+                        id: 3,
+                        name: "Kamala Dream",
+                        city: "Паттайа",
+                        price: 9000,
+                        rating: 5,
+                        description: "Лучший отель Тайланда!",
+                        image: "images/Тайланд.jpg",
+                    },
+                ];
+            })();
+
+            function saveHotelsToStorage() {
+                localStorage.setItem("hotels", JSON.stringify(hotels));
+            }
+
+            function createHotelCard(hotel) {
+                const stars = "*".repeat(hotel.rating);
+                const imageUrl = hotel.image || "https://via.placeholder.com/300x200";
+
+                const col = document.createElement("div");
+                col.className = "col";
+
+                const card = document.createElement("div");
+                card.className = "card h-100 shadow-sm";
+                card.style.backgroundColor = "#d4aaaa";
+
+                const img = document.createElement("img");
+                img.src = imageUrl;
+                img.className = "card-img-top";
+                img.alt = hotel.name;
+                img.style.height = "200px";
+                img.style.objectFit = "cover";
+
+                const cardBody = document.createElement("div");
+                cardBody.className = "card-body";
+
+                const title = document.createElement("h5");
+                title.className = "card-title fw-bold";
+                title.textContent = hotel.name;
+
+                const price = document.createElement("p");
+                price.className = "card-text text-danger fw-bold";
+                price.textContent = hotel.price + " руб/сутки";
+
+                const rating = document.createElement("p");
+                rating.className = "card-text";
+                rating.textContent = stars;
+
+                const city = document.createElement("p");
+                city.className = "card-text";
+                city.textContent = hotel.city;
+
+                const desc = document.createElement("p");
+                desc.className = "card-text small";
+                desc.textContent = hotel.description;
+
+                cardBody.append(title);
+                cardBody.append(price);
+                cardBody.append(rating);
+                cardBody.append(city);
+                cardBody.append(desc);
+
+                if (hotel.id === 1) {
+                    const button = document.createElement("a");
+                    button.href = "hotel.html";
+                    button.className = "btn btn-primary btn-sm mt-2";
+                    button.textContent = "Подробнее";
+                    cardBody.append(button);
+                }
+
+                card.append(img);
+                card.append(cardBody);
+                col.append(card);
+
+                return col;
+            }
+
+            function renderHotels() {
+                container.innerHTML = "";
+                for (const hotel of hotels) {
+                    container.append(createHotelCard(hotel));
+                }
+            }
+
+            function validateForm() {
+                const name = document.querySelector("#hotelName").value.trim();
+                const city = document.querySelector("#hotelCity").value.trim();
+                const price = document.querySelector("#hotelPrice").value;
+                const rating = document.querySelector("#hotelRating").value;
+                const desc = document.querySelector("#hotelDesc").value.trim();
+
+                if (!name) {
+                    alert("Введите название отеля");
+                    return false;
+                }
+                if (!city) {
+                    alert("Введите город");
+                    return false;
+                }
+                if (!price || price < 0) {
+                    alert("Введите корректную цену");
+                    return false;
+                }
+                if (!rating) {
+                    alert("Выберите рейтинг");
+                    return false;
+                }
+                if (!desc) {
+                    alert("Введите описание");
+                    return false;
+                }
+                return true;
+            }
+
+            document.querySelector("#addHotelForm").addEventListener("submit", (e) => {
+                e.preventDefault();
+                if (!validateForm()) {
+                    return;
+                }
+
+                const newHotel = {
+                    id: Date.now(),
+                    name: document.querySelector("#hotelName").value.trim(),
+                    city: document.querySelector("#hotelCity").value.trim(),
+                    price: Number.parseInt(document.querySelector("#hotelPrice").value, 10),
+                    rating: Number.parseInt(document.querySelector("#hotelRating").value, 10),
+                    description: document.querySelector("#hotelDesc").value.trim(),
+                    image: document.querySelector("#hotelImage").value.trim() || undefined,
+                };
+
+                hotels.push(newHotel);
+                saveHotelsToStorage();
+                renderHotels();
+
+                e.target.reset();
+                alert("Отель добавлен!");
+            });
+
+            renderHotels();
+        </script>
     </body>
 </html>
