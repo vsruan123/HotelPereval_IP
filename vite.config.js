@@ -1,5 +1,4 @@
 import path from "node:path";
-
 import { defineConfig } from "vite";
 
 export default defineConfig({
@@ -13,5 +12,9 @@ export default defineConfig({
                 contacts: path.resolve(import.meta.dirname, "contacts.html"),
             },
         },
+    },
+    server: {
+        port: 5173,
+        open: true,
     },
 });

@@ -1,0 +1,41 @@
+{
+    "hotels": [
+        {
+            "id": "1",
+            "name": "Морской Бриз",
+            "cityId": "2",
+            "price": 5000,
+            "rating": 4,
+            "description": "5 минут до моря! Отличный отель!",
+            "image": "images/морской бриз.webp"
+        },
+        {
+            "id": "2",
+            "name": "Космос",
+            "cityId": "1",
+            "price": 3500,
+            "rating": 3,
+            "description": "Вид на ВДНХ! Скидки на семейные номера.",
+            "image": "images/космос.jpg"
+        },
+        {
+            "id": "3",
+            "name": "Kamala Dream",
+            "cityId": "3",
+            "price": 9000,
+            "rating": 5,
+            "description": "Лучший отель Тайланда!",
+            "image": "images/Тайланд.jpg"
+        }
+    ],
+    "cities": [
+        { "id": "1", "name": "Москва" },
+        { "id": "2", "name": "Сочи" },
+        { "id": "3", "name": "Паттайя" }
+    ],
+    "categories": [
+        { "id": "1", "name": "Эконом" },
+        { "id": "2", "name": "Стандарт" },
+        { "id": "3", "name": "Люкс" }
+    ]
+}

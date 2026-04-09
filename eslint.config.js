@@ -3,24 +3,26 @@ import js from "@eslint/js";
 import json from "@eslint/json";
 import { defineConfig } from "eslint/config";
 import globals from "globals";
-// additional plugins
 import prettierConfig from "eslint-config-prettier";
 import htmlPlugin from "eslint-plugin-html";
 import importX from "eslint-plugin-import-x";
 import prettierPlugin from "eslint-plugin-prettier";
 import unicorn from "eslint-plugin-unicorn";
+import tsParser from "@typescript-eslint/parser";
+import tsPlugin from "@typescript-eslint/eslint-plugin";
 
 export default defineConfig([
     {
         ignores: ["node_modules/", "dist/", "build/", "package-lock.json"],
     },
     {
-        files: ["**/*.js", "**/*.html"],
+        files: ["**/*.js", "**/*.ts", "**/*.html"],
         languageOptions: {
             globals: {
                 ...globals.browser,
                 ...globals.node,
             },
+            parser: tsParser,
             parserOptions: {
                 ecmaVersion: 2022,
                 sourceType: "module",
@@ -32,10 +34,12 @@ export default defineConfig([
             html: htmlPlugin,
             import: importX,
             unicorn: unicorn,
+            "@typescript-eslint": tsPlugin,
         },
         rules: {
             ...js.configs.recommended.rules,
             ...unicorn.configs["recommended"].rules,
+            ...tsPlugin.configs.recommended.rules,
             "unicorn/prevent-abbreviations": "off",
             "import/no-unresolved": "error",
             "import/no-duplicates": "warn",
@@ -46,11 +50,18 @@ export default defineConfig([
                     "newlines-between": "always",
                 },
             ],
-            "no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
+            "no-unused-vars": "off",
+            "@typescript-eslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
             "prefer-const": "error",
             "no-var": "error",
             "prettier/prettier": "error",
             ...prettierConfig.rules,
+        },
+        settings: {
+            "import/resolver": {
+                typescript: true,
+                node: true,
+            },
         },
     },
     {
