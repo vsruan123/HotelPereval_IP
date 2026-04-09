@@ -1,0 +1,126 @@
+@font-face {
+    font-family: 'Narezka';
+    src: url('fonts/Narezka.woff2') format('woff2');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E2BEBE;
+    font-family: 'Narezka', 'Arial', sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #B29696;
+    margin: 10px 0 15px 0;
+    display: block;
+}
+
+img[alt="Логотип Перевал"] {
+    width: 150px; 
+    height: auto;
+    margin-bottom: 10px;
+    border: none;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin: 25px 0 15px 0;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin: 20px 0 15px 0;
+    border-bottom: 2px solid #B29696;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 1.5em;
+    margin: 20px 0 10px 0;
+}
+
+h4 {
+    font-size: 1.2em;
+    margin: 15px 0 10px 0;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #5D3A3A;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #8B5A5A;
+}
+
+ul, ol {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.feature-block {
+    background-color: #D4AAAA;
+    border: 1px solid #B29696;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.contact-block {
+    background-color: #D4AAAA;
+    border: 1px solid #B29696;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.promo-block {
+    background-color: #D4AAAA;
+    border: 3px dashed #5D3A3A;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.price {
+    color: #5D3A3A;
+    font-size: 1.2em;
+}
+
+.back-link {
+    margin: 30px 0;
+    display: inline-block;
+    background-color: #D4AAAA;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+.hotel-block {
+    margin: 30px 0;
+    display: inline-block;
+    background-color: #c5a6a6;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
