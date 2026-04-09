@@ -1,8 +1,3 @@
-@font-face {
-    font-family: 'Narezka';
-    src: url('fonts/Narezka.woff2') format('woff2');
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -11,38 +6,184 @@
 
 body {
     background-color: #E2BEBE;
+    color: #272A2A;
     font-family: 'Narezka', 'Arial', sans-serif;
     font-size: 18px;
     line-height: 1.5;
-    padding: 30px;
-    max-width: 1000px;
-    margin: 0 auto;
 }
 
-img {
-    max-width: 100%;
+@font-face {
+    font-family: 'Narezka';
+    src: local('Narezka'), url('fonts/Narezka.woff2') format('woff2');
+}
+
+.header-container {
+    background-color: #D4AAAA;
+    display: flex;
+    justify-content: center;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 30px;
+}
+
+.header {
+    width: 100%;
+    max-width: 1200px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-title img {
+    width: 60px;
     height: auto;
-    border-radius: 8px;
-    border: 3px solid #B29696;
-    margin: 10px 0 15px 0;
+    border: none;
+    border-radius: 0;
+}
+
+.logo {
+    font-size: 2em;
+    color: #272A2A;
+}
+
+.burger-checkbox {
+    display: none;
+}
+
+.burger-icon {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    z-index: 200;
+}
+
+.burger-icon span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #272A2A;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.menu > li {
+    margin: 0;
+}
+
+.menu a {
+    color: #272A2A;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #E2BEBE;
+    text-decoration: none;
+}
+
+.dropdown {
+    position: relative;
+}
+
+
+.dropdown:hover > span {
+    background-color: #E2BEBE;
+    border-radius: 5px 5px 0 0;
+}
+
+.features-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #D4AAAA;
+    border: 1px solid #B29696;
+    border-radius: 0 5px 5px 5px;
+    padding: 10px 0;
+    min-width: 150px;
+    z-index: 100;
+    list-style: none;
+}
+
+.dropdown:hover .features-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.features-menu li {
+    margin: 0;
+    padding: 0;
+}
+
+.features-menu a {
+    padding: 8px 15px;
+    color: #272A2A;
     display: block;
 }
 
-img[alt="Логотип Перевал"] {
-    width: 150px; 
-    height: auto;
-    margin-bottom: 10px;
-    border: none;
+.features-menu a:hover {
+    background-color: #E2BEBE;
+    border-radius: 0;
+}
+
+.hotel-item {
+    background-color: #dfa8a8;
+    border: 2px solid #B29696;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.hotel-item:last-child {
+    margin-bottom: 0;
+}
+
+.hotel-item img {
+    margin-top: 15px;
+}
+
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.content {
+    min-height: 500px;
+    padding: 20px 0;
 }
 
 h1 {
     font-size: 2.2em;
     margin: 25px 0 15px 0;
+    font-weight: normal;
 }
 
 h2 {
     font-size: 1.8em;
     margin: 20px 0 15px 0;
+    font-weight: normal;
     border-bottom: 2px solid #B29696;
     padding-bottom: 5px;
 }
@@ -50,11 +191,13 @@ h2 {
 h3 {
     font-size: 1.5em;
     margin: 20px 0 10px 0;
+    font-weight: normal;
 }
 
 h4 {
     font-size: 1.2em;
     margin: 15px 0 10px 0;
+    font-weight: normal;
 }
 
 p {
@@ -63,6 +206,8 @@ p {
 
 a {
     color: #5D3A3A;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 a:hover {
@@ -77,6 +222,22 @@ ul, ol {
 
 li {
     margin-bottom: 5px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #B29696;
+    margin: 10px 0 15px 0;
+    display: block;
+}
+
+img[alt="Логотип Перевал"] {
+    width: 60px;
+    height: auto;
+    margin-bottom: 0;
+    border: none;
 }
 
 .feature-block {
@@ -105,22 +266,216 @@ li {
 }
 
 .price {
+    font-weight: bold;
     color: #5D3A3A;
     font-size: 1.2em;
 }
 
-.back-link {
-    margin: 30px 0;
-    display: inline-block;
+.footer-container {
     background-color: #D4AAAA;
-    padding: 8px 16px;
-    border-radius: 5px;
+    border-radius: 10px 10px 0 0;
+    margin-top: 50px;
+    padding: 30px 20px;
 }
 
-.hotel-block {
-    margin: 30px 0;
-    display: inline-block;
-    background-color: #c5a6a6;
-    padding: 8px 16px;
-    border-radius: 5px;
+.footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-column h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+    border-bottom: 2px solid #B29696;
+    padding-bottom: 5px;
+}
+
+.footer-column ul {
+    list-style-type: none;
+    margin-left: 0;
+}
+
+.footer-column li {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    color: #272A2A;
+    font-weight: normal;
+}
+
+.footer-column a:hover {
+    color: #5D3A3A;
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-links img {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    margin: 0;
+    transition: transform 0.2s;
+}
+
+.social-links img:hover {
+    transform: scale(1.1);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #B29696;
+    font-size: 0.9em;
+}
+
+
+@media only screen and (max-width: 600px) {
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+    }
+    
+    .logo-title {
+        flex-direction: row;
+        gap: 10px;
+    }
+    
+    .logo-title img {
+        width: 40px;
+    }
+    
+    .logo {
+        font-size: 1.5em;
+    }
+    
+    .burger-icon {
+        display: flex;
+    }
+    
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: #D4AAAA;
+        padding: 20px;
+        margin: 0;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        z-index: 100;
+        gap: 15px;
+    }
+    
+    .burger-checkbox:checked ~ .menu {
+        display: flex;
+    }
+    
+    .menu > li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .menu a {
+        display: block;
+        padding: 12px;
+        font-size: 1.2em;
+    }
+    
+    .dropdown {
+        width: 100%;
+    }
+    
+    .dropdown > span {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        font-size: 1.2em;
+    }
+    
+    .features-menu {
+        position: static;
+        display: none;
+        width: 100%;
+        margin-top: 10px;
+        border-radius: 5px;
+    }
+    
+    .dropdown:hover .features-menu,
+    .dropdown:focus-within .features-menu {
+        display: flex;
+    }
+    
+    .features-menu a {
+        font-size: 1em;
+        padding: 10px;
+    }
+    
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+}
+
+@media only screen and (min-width: 601px) and (max-width: 960px) {
+    .header {
+        flex-direction: row;
+    }
+    
+    .footer {
+        flex-wrap: wrap;
+    }
+    
+    .footer-column {
+        flex: 0 0 calc(50% - 15px);
+    }
+    
+    .feature-block,
+    .contact-block,
+    .promo-block {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width: 961px) {
+    .page {
+        width: 100%;
+    }
+    
+    .footer-column {
+        flex: 1;
+    }
 }

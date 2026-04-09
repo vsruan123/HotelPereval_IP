@@ -1,33 +1,96 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <title>Контакты - Сервис бронирования отелей "Перевал"</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <img src="images/логотип.png" alt="Логотип Перевал">
-    <h1>Сервис бронирования отелей "ПЕРЕВАЛ"</h1>
-    <p><a href="index.html">На главную</a></p>
-    <h2>КОНТАКТЫ</h2>
-    <p>Как нас найти?</p>
-    <div class="contact-block">
-        <h3>Адреса наших офисов:</h3>
-        <ul>
-            <li>г. Ульяновск, ул. Северный Венец, д. 32, офис 44</li>
-            <li>г. Димитровград, ул. Кирова, д. 20</li>
-            <li>г. Москва, ул. Ленина, стр. 1, офис 12</li>
-        </ul>
-        <p>Номер телефона: +7 (495) 123-45-67</p>
-        <p>Email: pereval@booking.ru</p>
-    </div>
-    <h3>Реквизиты компании:</h3>
-    <p>ООО "Перевал"<br>ИНН 1234567890<br>КПП 123456001</p>
-    <h3>Режим работы:</h3>
-    <ul>
-        <li>Будние дни: с 10:00 до 18:00</li>
-        <li>Суббота: с 11:00 до 17:00</li>
-        <li>Воскресенье: выходной</li>
-    </ul>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+        <title>Контакты - Сервис бронирования отелей "Перевал"</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="header-container">
+            <div class="header">
+                <div class="logo-title">
+                    <img src="images/логотип.png" alt="Логотип Перевал" />
+                    <div class="logo">ПЕРЕВАЛ</div>
+                </div>
+                <ul class="menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li class="dropdown">
+                        <span>Меню ▾</span>
+                        <ul class="features-menu">
+                            <li><a href="catalog.html">Каталог</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="about.html">О нас</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <h1>КОНТАКТЫ</h1>
+                <p><strong>Как нас найти?</strong></p>
+                
+                <div class="contact-block">
+                    <h3>Адреса наших офисов:</h3>
+                    <ul>
+                        <li>г. Ульяновск, ул. Северный Венец, д. 32, офис 44</li>
+                        <li>г. Димитровград, ул. Кирова, д. 20</li>
+                        <li>г. Москва, ул. Ленина, стр. 1, офис 12</li>
+                    </ul>
+                    
+                    <p><strong>Номер телефона:</strong> +7 (495) 123-45-67</p>
+                    <p><strong>Email:</strong> pereval@booking.ru</p>
+                </div>
+                
+                <h3>Реквизиты компании:</h3>
+                <p>ООО "Перевал"<br />ИНН 1234567890<br />КПП 123456001</p>
+                
+                <h3>Режим работы:</h3>
+                <ul>
+                    <li>Будние дни:с 10:00 до 18:00</li>
+                    <li>Суббота: с 11:00 до 17:00</li>
+                    <li>Воскресенье: выходной</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-container">
+            <div class="footer">
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>📞 +7 (495) 123-45-67</li>
+                        <li>✉️ pereval@booking.ru</li>
+                        <li>📍 г. Ульяновск, ул. Ленина, 1</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Время работы</h3>
+                    <ul>
+                        <li>Пн-Пт: 10:00 - 18:00</li>
+                        <li>Сб: 11:00 - 17:00</li>
+                        <li>Вс: выходной</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="https://vk.com/ulstu73?from=groups"><img src="images/vk.svg" alt="VK" /></a>
+                        <a href="https://t.me/s/ulstu73"><img src="images/tg.svg" alt="Telegram" /></a>
+                        <a href="https://ok.ru/group/60964706254989"><img src="images/ok.svg" alt="OK" /></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>Сервис бронирования отелей "Перевал", все права защищены</p>
+            </div>
+        </div>
+    </body>
 </html>
