@@ -4,7 +4,6 @@ import type { Hotel } from "./hotel";
 
 export interface AppState {
     hotels: Hotel[];
-    hotelQuery: string | undefined;
     cities: City[];
     categories: Category[];
     editingHotel: Hotel | undefined;

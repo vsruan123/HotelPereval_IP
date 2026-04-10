@@ -10,7 +10,6 @@ const confirmRoot = document.querySelector("#hotel-confirm-root")! as HTMLElemen
 
 const state: AppState = {
     hotels: [],
-    hotelQuery: undefined,
     cities: [],
     categories: [],
     editingHotel: undefined,
@@ -24,7 +23,7 @@ const actions = createHotelActions(state, renderApp);
 function renderApp() {
     HotelTable(
         {
-            hotels: actions.getFilteredHotels(),
+            hotels: state.hotels,
             onEdit: actions.handleEdit,
             onDelete: actions.handleDelete,
         },
@@ -57,11 +56,6 @@ function renderApp() {
 
 document.querySelector("#add-hotel-btn")?.addEventListener("click", () => {
     actions.handleCreate();
-});
-
-document.querySelector("#search-input")?.addEventListener("input", (event) => {
-    state.hotelQuery = (event.target as HTMLInputElement).value;
-    renderApp();
 });
 
 await actions.handleInit();

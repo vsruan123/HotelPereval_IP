@@ -1,24 +1,10 @@
-import { citiesApi } from "D:/Интернет-программирование/LabWork01/src/api/cities-api.ts";
-import { categoriesApi } from "D:/Интернет-программирование/LabWork01/src/api/categories-api.ts";
-import { hotelsApi } from "D:/Интернет-программирование/LabWork01/src/api/hotels-api.ts";
+import { citiesApi } from "../api/cities-api.ts";
+import { categoriesApi } from "../api/categories-api.ts";
+import { hotelsApi } from "../api/hotels-api.ts";
 import type { AppState } from "../types/app-state";
 import type { Hotel } from "../types/hotel";
 
 export const createHotelActions = (state: AppState, render: () => void) => ({
-    getFilteredHotels: () => {
-        if (!state.hotelQuery) return state.hotels;
-
-        const query = state.hotelQuery.toLowerCase().trim();
-        if (!query) return state.hotels;
-
-        return state.hotels.filter(
-            (hotel) =>
-                hotel.name.toLowerCase().includes(query) ||
-                hotel.city?.name.toLowerCase().includes(query) ||
-                hotel.description.toLowerCase().includes(query)
-        );
-    },
-
     handleInit: async () => {
         try {
             const [hotels, cities, categories] = await Promise.all([
