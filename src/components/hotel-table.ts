@@ -34,6 +34,10 @@ export const HotelTable = (properties: HotelTableProperties, container: HTMLElem
                                           <i class="bi bi-geo-alt-fill"></i>
                                           ${hotel.city?.name || "Город не указан"}
                                       </p>
+                                      <p class="card-text">
+                                          <i class="bi bi-tag-fill"></i>
+                                          ${hotel.category?.name || "Категория не указана"}
+                                      </p>
                                       <p class="card-text small flex-grow-1">${hotel.description}</p>
                                       <div class="d-flex flex-column gap-2 mt-3">
                                           <div class="btn-group w-100">

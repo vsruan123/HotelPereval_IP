@@ -38,6 +38,7 @@ export const HotelForm = (properties: HotelFormProperties, container: HTMLElemen
             id: properties.hotel?.id,
             name: formData.get("name") as string,
             cityId: formData.get("cityId") as string,
+            categoryId: formData.get("categoryId") as string,
             price: Number(formData.get("price")),
             rating: Number(formData.get("rating")),
             description: formData.get("description") as string,
@@ -89,6 +90,24 @@ export const HotelForm = (properties: HotelFormProperties, container: HTMLElemen
                                                 ?selected=${properties.hotel?.cityId === city.id}
                                             >
                                                 ${city.name}
+                                            </option>
+                                        `
+                                    )}
+                                </select>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label class="form-label">Категория *</label>
+                                <select name="categoryId" class="form-select" required>
+                                    <option value="" disabled ?selected=${properties.hotel?.categoryId == undefined}>
+                                        Выберите категорию...
+                                    </option>
+                                    ${properties.categories?.map(
+                                        (category) => html`
+                                            <option
+                                                value="${category.id}"
+                                                ?selected=${properties.hotel?.categoryId === category.id}
+                                            >
+                                                ${category.name}
                                             </option>
                                         `
                                     )}

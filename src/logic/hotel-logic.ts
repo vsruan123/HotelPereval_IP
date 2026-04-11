@@ -69,8 +69,12 @@ export const createHotelActions = (state: AppState, render: () => void) => ({
         if (!dataToSave) return;
         try {
             const saved = await hotelsApi.save(dataToSave);
+
             const cityInfo = state.cities.find((city) => city.id === saved.cityId);
-            const fullHotel = { ...saved, city: cityInfo };
+            const categoryInfo = state.categories.find((category) => category.id === saved.categoryId);
+
+            const fullHotel = { ...saved, city: cityInfo, category: categoryInfo };
+
             state.hotels = dataToSave.id
                 ? state.hotels.map((h) => (h.id === saved.id ? fullHotel : h))
                 : [...state.hotels, fullHotel];
