@@ -1,5 +1,12 @@
-import type { City } from "./city";
-import type { Category } from "./category";
+export interface City {
+    id: string;
+    name: string;
+}
+
+export interface Category {
+    id: string;
+    name: string;
+}
 
 export interface Hotel {
     id?: string;
