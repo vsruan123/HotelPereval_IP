@@ -12,7 +12,7 @@ export const HotelList = ({ hotels, onEdit, onDelete }: HotelListProps) => {
         return (
             <div className="text-center p-5">
                 <i className="bi bi-building fs-1 text-muted"></i>
-                <p className="text-muted mt-2">Нет отелей. Добавьте первый отель!</p>
+                <p className="text-muted mt-2">Нет отелей.</p>
             </div>
         );
     }

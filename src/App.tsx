@@ -35,15 +35,14 @@ export const App = () => {
                 </div>
             </div>
 
-            {isFormOpen && (
-                <HotelForm
-                    hotel={editingHotel}
-                    cities={cities}
-                    categories={categories}
-                    onSave={saveHotel}
-                    onCancel={closeForm}
-                />
-            )}
+<HotelForm
+    hotel={editingHotel}
+    cities={cities}
+    categories={categories}
+    isOpen={isFormOpen}
+    onSave={saveHotel}
+    onCancel={closeForm}
+/>
 
             <HotelList hotels={hotels} onEdit={openEditForm} onDelete={deleteHotel} />
         </div>

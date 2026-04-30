@@ -1,6 +1,6 @@
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 
-import type { Hotel, City, Category } from "../app/types";
+import type { Category, City, Hotel } from "../app/types";
 
 const DEFAULT_HOTELS: Hotel[] = [
     {
@@ -57,13 +57,23 @@ export const useHotels = () => {
     const [hotels, setHotels] = useState<Hotel[]>([]);
     const [cities] = useState<City[]>(DEFAULT_CITIES);
     const [categories] = useState<Category[]>(DEFAULT_CATEGORIES);
-    const [editingHotel, setEditingHotel] = useState<Hotel>();
+    const [editingHotel, setEditingHotel] = useState<Hotel | undefined>();
     const [isFormOpen, setIsFormOpen] = useState(false);
 
     useEffect(() => {
         const stored = localStorage.getItem("hotels");
         if (stored) {
-            setHotels(JSON.parse(stored));
+            try {
+                const parsed = JSON.parse(stored);
+                const hotelsWithRelations = parsed.map((hotel: Hotel) => ({
+                    ...hotel,
+                    city: DEFAULT_CITIES.find((c) => c.id === hotel.cityId),
+                    category: DEFAULT_CATEGORIES.find((c) => c.id === hotel.categoryId),
+                }));
+                setHotels(hotelsWithRelations);
+            } catch {
+                setHotels(DEFAULT_HOTELS);
+            }
         } else {
             setHotels(DEFAULT_HOTELS);
         }
@@ -71,21 +81,21 @@ export const useHotels = () => {
 
     useEffect(() => {
         if (hotels.length > 0) {
-            localStorage.setItem("hotels", JSON.stringify(hotels));
+            const hotelsToStore = hotels.map(({ city: _city, category: _category, ...rest }) => rest);
+            localStorage.setItem("hotels", JSON.stringify(hotelsToStore));
         }
     }, [hotels]);
 
-    const addHotel = (hotel: Hotel) => {
-        const city = cities.find((c) => c.id === hotel.cityId);
-        const category = categories.find((c) => c.id === hotel.categoryId);
-
+    const addHotel = (hotelData: Omit<Hotel, "id">) => {
+        const city = cities.find((c) => c.id === hotelData.cityId);
+        const category = categories.find((c) => c.id === hotelData.categoryId);
         const newId = Date.now().toString();
 
         const newHotel: Hotel = {
-            ...hotel,
+            ...hotelData,
             id: newId,
-            city: city,
-            category: category,
+            city,
+            category,
         };
 
         setHotels((prev) => [...prev, newHotel]);
@@ -93,13 +103,27 @@ export const useHotels = () => {
         setEditingHotel(undefined);
     };
 
-    const updateHotel = (hotel: Hotel) => {
-        const city = cities.find((c) => c.id === hotel.cityId);
-        const category = categories.find((c) => c.id === hotel.categoryId);
-        const fullHotel = { ...hotel, city, category };
-        setHotels((prev) => prev.map((h) => (h.id === hotel.id ? fullHotel : h)));
+    const updateHotel = (hotelData: Hotel) => {
+        const city = cities.find((c) => c.id === hotelData.cityId);
+        const category = categories.find((c) => c.id === hotelData.categoryId);
+
+        const updatedHotel: Hotel = {
+            ...hotelData,
+            city,
+            category,
+        };
+
+        setHotels((prev) => prev.map((hotel) => (hotel.id === hotelData.id ? updatedHotel : hotel)));
         setIsFormOpen(false);
         setEditingHotel(undefined);
+    };
+
+    const saveHotel = (hotelData: Hotel) => {
+        if (hotelData.id) {
+            updateHotel(hotelData);
+        } else {
+            addHotel(hotelData);
+        }
     };
 
     const deleteHotel = (id: string) => {
@@ -119,14 +143,6 @@ export const useHotels = () => {
     const closeForm = () => {
         setEditingHotel(undefined);
         setIsFormOpen(false);
-    };
-
-    const saveHotel = (hotel: Hotel) => {
-        if (hotel.id) {
-            updateHotel(hotel);
-        } else {
-            addHotel(hotel);
-        }
     };
 
     return {
