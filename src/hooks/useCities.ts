@@ -1,31 +1,33 @@
 import { useEffect, useState } from "react";
-
-import { citiesApi } from "../api/cities-api.ts";
-import type { City } from "../app/types.ts";
+import { citiesApi } from "../api/cities-api";
+import type { City } from "../app/types";
 
 export const useCities = () => {
-    const [cities, setCities] = useState<City[]>([]);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState<string>();
+  const [cities, setCities] = useState<City[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
-    useEffect(() => {
-        const controller = new AbortController();
-        const loadCities = async () => {
-            try {
-                const data = await citiesApi.getAll(controller.signal);
-                setCities(data);
-            } catch (error_) {
-                const err = error_ as Error;
-                if (err.name !== "AbortError") {
-                    setError(err.message);
-                }
-            } finally {
-                setIsLoading(false);
-            }
-        };
-        loadCities();
-        return () => controller.abort();
-    }, []);
+  useEffect(() => {
+    const controller = new AbortController();
+    const loadCities = async () => {
+      try {
+        setError(null);
+        setIsLoading(true);
+        const data = await citiesApi.getAll(controller.signal);
+        setCities(data);
+      } catch (err) {
+        const error = err as Error;
+        if (error.name !== "AbortError") {
+          console.error(error.message);
+          setError(error.message);
+        }
+      } finally {
+        setIsLoading(false);
+      }
+    };
+    loadCities();
+    return () => controller.abort();
+  }, []);
 
-    return { cities, isLoading, error };
+  return { cities, isLoading, error };
 };

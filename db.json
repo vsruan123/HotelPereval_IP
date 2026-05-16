@@ -22,43 +22,13 @@
     },
     {
       "id": "3",
-      "name": "Kamala Dream",
+      "name": "Kamala Dream11111",
       "cityId": "3",
       "categoryId": "3",
       "price": 9000,
       "rating": 5,
       "description": "Лучший отель Тайланда!",
       "image": "images/Тайланд.jpg"
-    },
-    {
-      "name": "ййййй",
-      "cityId": "1",
-      "categoryId": "2",
-      "price": 11110,
-      "rating": 3,
-      "description": "11111",
-      "image": "1111",
-      "id": "a0o49liRJUw"
-    },
-    {
-      "name": "йййй",
-      "cityId": "1",
-      "categoryId": "1",
-      "price": 11110,
-      "rating": 4,
-      "description": "11111",
-      "image": "1111",
-      "id": "VEb9n7NKkcs"
-    },
-    {
-      "name": "отель",
-      "cityId": "1",
-      "categoryId": "2",
-      "price": 1110,
-      "rating": 3,
-      "description": "1111",
-      "image": "https://avatars.mds.yandex.net/i?id=d6273756737872e5a193239b32d4d0fe_l-12622473-images-thumbs&n=13",
-      "id": "oNv-Ar2kbpU"
     }
   ],
   "cities": [
