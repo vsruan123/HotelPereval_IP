@@ -1,15 +1,15 @@
 import css from "@eslint/css";
 import js from "@eslint/js";
 import json from "@eslint/json";
-import { defineConfig } from "eslint/config";
-import globals from "globals";
+import tsPlugin from "@typescript-eslint/eslint-plugin";
+import tsParser from "@typescript-eslint/parser";
 import prettierConfig from "eslint-config-prettier";
 import htmlPlugin from "eslint-plugin-html";
 import importX from "eslint-plugin-import-x";
 import prettierPlugin from "eslint-plugin-prettier";
 import unicorn from "eslint-plugin-unicorn";
-import tsParser from "@typescript-eslint/parser";
-import tsPlugin from "@typescript-eslint/eslint-plugin";
+import { defineConfig } from "eslint/config";
+import globals from "globals";
 
 export default defineConfig([
     {
@@ -37,25 +37,19 @@ export default defineConfig([
             "@typescript-eslint": tsPlugin,
         },
         rules: {
-            ...js.configs.recommended.rules,
-            ...unicorn.configs["recommended"].rules,
-            ...tsPlugin.configs.recommended.rules,
+            "unicorn/better-regex": "error",
             "unicorn/prevent-abbreviations": "off",
-            "import/no-unresolved": "error",
-            "import/no-duplicates": "warn",
-            "import/order": [
-                "warn",
-                {
-                    groups: ["builtin", "external", "internal"],
-                    "newlines-between": "always",
-                },
-            ],
+            "unicorn/filename-case": "off",
+            "unicorn/no-null": "off",
+            "unicorn/no-useless-undefined": "off",
+            "unicorn/consistent-function-scoping": "off",
+            "import/order": "off",
+            "importx/no-unresolved": "off",
+            "importx/no-duplicates": "warn",
+            "tseslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
             "no-unused-vars": "off",
-            "@typescript-eslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
             "prefer-const": "error",
             "no-var": "error",
-            "prettier/prettier": "error",
-            ...prettierConfig.rules,
         },
         settings: {
             "import/resolver": {

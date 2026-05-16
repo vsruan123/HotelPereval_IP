@@ -1,13 +1,12 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { App } from "./App";
+
+import { App } from "./app/App";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import "./styles.css"; 
+import "./styles.css";
 
-const container = document.querySelector("#root")!;
-
-createRoot(container).render(
+createRoot(document.querySelector("#root")!).render(
     <StrictMode>
         <App />
     </StrictMode>

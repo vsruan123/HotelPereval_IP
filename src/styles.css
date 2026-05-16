@@ -62,7 +62,6 @@ body {
     .display-4 {
         font-size: 2rem;
     }
-
     .card-img-top {
         height: 180px;
     }
@@ -72,8 +71,40 @@ body {
     .display-4 {
         font-size: 1.5rem;
     }
-
     h1 {
         font-size: 1.5rem;
     }
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: #5d3a3a;
+    background-color: #e2bebe;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+
+.footer {
+    background-color: #d4aaaa;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.header {
+    background-color: #d4aaaa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main {
+    min-height: calc(100vh - 120px);
+}
+
+.error {
+    color: #dc3545;
+    background-color: #f8d7da;
+    padding: 0.75rem;
+    border-radius: 0.25rem;
 }
